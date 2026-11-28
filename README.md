@@ -1,0 +1,1 @@
+# Generative-AI-and-Its-Applications-Lab-Assignment
