@@ -5,7 +5,9 @@ A collection of practical Generative AI experiments and projects developed as pa
 
 **University:** K.R. Mangalam University  
 **Programme:** Master of Computer Applications (MCA)  
-**Author:** Riju Saha
+**Author:** Riju Kumar Saha
+
+**Roll NO.:** 2501940018
 
 ---
 
