@@ -1,0 +1,27 @@
+
+[
+  {
+    "topic": "graphs",
+    "tip": "Sketch a graph, then mark a path through three vertices."
+  },
+  {
+    "topic": "Python loops",
+    "tip": "Trace a loop by writing the counter after each step."
+  },
+  {
+    "topic": "fractions",
+    "tip": "Draw equal parts and label the fraction you shaded."
+  },
+  {
+    "topic": "sets",
+    "tip": "Draw a Venn diagram and label the intersection."
+  },
+  {
+    "topic": "sorting",
+    "tip": "Sort five values by hand and record each swap."
+  },
+  {
+    "topic": "probability",
+    "tip": "List the outcomes of two coin tosses before counting."
+  }
+]
